@@ -192,5 +192,15 @@ mariadb/mariadb_data
 # 엑셀 임시 파일 제외
 ~$*.xlsx
 
-# codex - AGENT.md
-AGENT.md
+# codex - AGENTS.md
+AGENTS.md
+.codex
+
+# pdf 파일 제외
+*.pdf
+
+# txt 파일 제외
+*.txt
+
+# 여행방문지_ 결측치_처리_기준.md 제외
+여행·방문지_결측치_처리_기준.md
